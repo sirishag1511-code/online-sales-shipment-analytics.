@@ -32,4 +32,6 @@ Translated sales and shipment data into actionable business insights.
 
 ## Star Schema
 
+<img width="1155" height="584" alt="image" src="https://github.com/user-attachments/assets/57bd654e-d67c-40bc-babd-f1a80ad3bf99" />
+
 
