@@ -24,3 +24,12 @@ Key Findings
   
 Project Outcomes
 Translated sales and shipment data into actionable business insights.
+
+## Dashboard Overview
+
+<img width="1497" height="850" alt="image" src="https://github.com/user-attachments/assets/c28525bb-5f85-4624-b358-412d203fce4c" />
+
+
+## Star Schema
+
+
